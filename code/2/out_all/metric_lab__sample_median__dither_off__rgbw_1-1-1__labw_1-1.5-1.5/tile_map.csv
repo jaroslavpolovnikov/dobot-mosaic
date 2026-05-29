@@ -1,0 +1,1651 @@
+tile_id,x_mm,y_mm,size_mm,color_index,color_name,code
+1,0.0,0.0,5,24,Black,Noi
+2,6.0,0.0,5,23,Chocolate,CHO
+3,12.0,0.0,5,31,Yellow,JAU
+4,18.0,0.0,5,31,Yellow,JAU
+5,24.0,0.0,5,22,Toffee,CAR
+6,30.0,0.0,5,23,Chocolate,CHO
+7,36.0,0.0,5,14,Linen,Lin
+8,42.0,0.0,5,21,Australian green,VEA
+9,48.0,0.0,5,23,Chocolate,CHO
+10,54.0,0.0,5,23,Chocolate,CHO
+11,60.0,0.0,5,23,Chocolate,CHO
+12,66.0,0.0,5,23,Chocolate,CHO
+13,72.0,0.0,5,22,Toffee,CAR
+14,78.0,0.0,5,23,Chocolate,CHO
+15,84.0,0.0,5,23,Chocolate,CHO
+16,90.0,0.0,5,23,Chocolate,CHO
+17,96.0,0.0,5,23,Chocolate,CHO
+18,102.0,0.0,5,24,Black,Noi
+19,108.0,0.0,5,24,Black,Noi
+20,114.0,0.0,5,24,Black,Noi
+21,120.0,0.0,5,24,Black,Noi
+22,126.0,0.0,5,20,Dark green,VEF
+23,132.0,0.0,5,24,Black,Noi
+24,138.0,0.0,5,24,Black,Noi
+25,144.0,0.0,5,24,Black,Noi
+26,150.0,0.0,5,24,Black,Noi
+27,156.0,0.0,5,24,Black,Noi
+28,162.0,0.0,5,24,Black,Noi
+29,168.0,0.0,5,24,Black,Noi
+30,174.0,0.0,5,24,Black,Noi
+31,180.0,0.0,5,24,Black,Noi
+32,186.0,0.0,5,23,Chocolate,CHO
+33,192.0,0.0,5,24,Black,Noi
+34,198.0,0.0,5,24,Black,Noi
+35,204.0,0.0,5,24,Black,Noi
+36,210.0,0.0,5,24,Black,Noi
+37,216.0,0.0,5,24,Black,Noi
+38,222.0,0.0,5,24,Black,Noi
+39,228.0,0.0,5,24,Black,Noi
+40,234.0,0.0,5,24,Black,Noi
+41,240.0,0.0,5,24,Black,Noi
+42,246.0,0.0,5,23,Chocolate,CHO
+43,252.0,0.0,5,23,Chocolate,CHO
+44,258.0,0.0,5,21,Australian green,VEA
+45,264.0,0.0,5,21,Australian green,VEA
+46,270.0,0.0,5,21,Australian green,VEA
+47,276.0,0.0,5,21,Australian green,VEA
+48,282.0,0.0,5,29,Charcoal,Ant
+49,288.0,0.0,5,29,Charcoal,Ant
+50,294.0,0.0,5,21,Australian green,VEA
+51,0.0,6.0,5,24,Black,Noi
+52,6.0,6.0,5,23,Chocolate,CHO
+53,12.0,6.0,5,7,Ivory,Ivo
+54,18.0,6.0,5,2,White,BAU
+55,24.0,6.0,5,22,Toffee,CAR
+56,30.0,6.0,5,23,Chocolate,CHO
+57,36.0,6.0,5,22,Toffee,CAR
+58,42.0,6.0,5,23,Chocolate,CHO
+59,48.0,6.0,5,23,Chocolate,CHO
+60,54.0,6.0,5,22,Toffee,CAR
+61,60.0,6.0,5,22,Toffee,CAR
+62,66.0,6.0,5,31,Yellow,JAU
+63,72.0,6.0,5,23,Chocolate,CHO
+64,78.0,6.0,5,24,Black,Noi
+65,84.0,6.0,5,23,Chocolate,CHO
+66,90.0,6.0,5,23,Chocolate,CHO
+67,96.0,6.0,5,24,Black,Noi
+68,102.0,6.0,5,24,Black,Noi
+69,108.0,6.0,5,20,Dark green,VEF
+70,114.0,6.0,5,20,Dark green,VEF
+71,120.0,6.0,5,20,Dark green,VEF
+72,126.0,6.0,5,20,Dark green,VEF
+73,132.0,6.0,5,24,Black,Noi
+74,138.0,6.0,5,24,Black,Noi
+75,144.0,6.0,5,24,Black,Noi
+76,150.0,6.0,5,24,Black,Noi
+77,156.0,6.0,5,24,Black,Noi
+78,162.0,6.0,5,24,Black,Noi
+79,168.0,6.0,5,24,Black,Noi
+80,174.0,6.0,5,23,Chocolate,CHO
+81,180.0,6.0,5,23,Chocolate,CHO
+82,186.0,6.0,5,24,Black,Noi
+83,192.0,6.0,5,24,Black,Noi
+84,198.0,6.0,5,24,Black,Noi
+85,204.0,6.0,5,24,Black,Noi
+86,210.0,6.0,5,24,Black,Noi
+87,216.0,6.0,5,24,Black,Noi
+88,222.0,6.0,5,24,Black,Noi
+89,228.0,6.0,5,24,Black,Noi
+90,234.0,6.0,5,24,Black,Noi
+91,240.0,6.0,5,24,Black,Noi
+92,246.0,6.0,5,24,Black,Noi
+93,252.0,6.0,5,24,Black,Noi
+94,258.0,6.0,5,23,Chocolate,CHO
+95,264.0,6.0,5,21,Australian green,VEA
+96,270.0,6.0,5,21,Australian green,VEA
+97,276.0,6.0,5,21,Australian green,VEA
+98,282.0,6.0,5,21,Australian green,VEA
+99,288.0,6.0,5,29,Charcoal,Ant
+100,294.0,6.0,5,29,Charcoal,Ant
+101,0.0,12.0,5,23,Chocolate,CHO
+102,6.0,12.0,5,23,Chocolate,CHO
+103,12.0,12.0,5,16,Coffee,CAF
+104,18.0,12.0,5,8,Honey,MIE
+105,24.0,12.0,5,22,Toffee,CAR
+106,30.0,12.0,5,23,Chocolate,CHO
+107,36.0,12.0,5,22,Toffee,CAR
+108,42.0,12.0,5,23,Chocolate,CHO
+109,48.0,12.0,5,24,Black,Noi
+110,54.0,12.0,5,23,Chocolate,CHO
+111,60.0,12.0,5,22,Toffee,CAR
+112,66.0,12.0,5,23,Chocolate,CHO
+113,72.0,12.0,5,24,Black,Noi
+114,78.0,12.0,5,20,Dark green,VEF
+115,84.0,12.0,5,20,Dark green,VEF
+116,90.0,12.0,5,24,Black,Noi
+117,96.0,12.0,5,24,Black,Noi
+118,102.0,12.0,5,24,Black,Noi
+119,108.0,12.0,5,24,Black,Noi
+120,114.0,12.0,5,24,Black,Noi
+121,120.0,12.0,5,20,Dark green,VEF
+122,126.0,12.0,5,24,Black,Noi
+123,132.0,12.0,5,24,Black,Noi
+124,138.0,12.0,5,24,Black,Noi
+125,144.0,12.0,5,24,Black,Noi
+126,150.0,12.0,5,24,Black,Noi
+127,156.0,12.0,5,24,Black,Noi
+128,162.0,12.0,5,24,Black,Noi
+129,168.0,12.0,5,24,Black,Noi
+130,174.0,12.0,5,24,Black,Noi
+131,180.0,12.0,5,24,Black,Noi
+132,186.0,12.0,5,24,Black,Noi
+133,192.0,12.0,5,24,Black,Noi
+134,198.0,12.0,5,24,Black,Noi
+135,204.0,12.0,5,24,Black,Noi
+136,210.0,12.0,5,24,Black,Noi
+137,216.0,12.0,5,24,Black,Noi
+138,222.0,12.0,5,24,Black,Noi
+139,228.0,12.0,5,24,Black,Noi
+140,234.0,12.0,5,24,Black,Noi
+141,240.0,12.0,5,24,Black,Noi
+142,246.0,12.0,5,24,Black,Noi
+143,252.0,12.0,5,24,Black,Noi
+144,258.0,12.0,5,24,Black,Noi
+145,264.0,12.0,5,23,Chocolate,CHO
+146,270.0,12.0,5,21,Australian green,VEA
+147,276.0,12.0,5,21,Australian green,VEA
+148,282.0,12.0,5,21,Australian green,VEA
+149,288.0,12.0,5,21,Australian green,VEA
+150,294.0,12.0,5,21,Australian green,VEA
+151,0.0,18.0,5,23,Chocolate,CHO
+152,6.0,18.0,5,23,Chocolate,CHO
+153,12.0,18.0,5,23,Chocolate,CHO
+154,18.0,18.0,5,23,Chocolate,CHO
+155,24.0,18.0,5,22,Toffee,CAR
+156,30.0,18.0,5,22,Toffee,CAR
+157,36.0,18.0,5,22,Toffee,CAR
+158,42.0,18.0,5,23,Chocolate,CHO
+159,48.0,18.0,5,24,Black,Noi
+160,54.0,18.0,5,24,Black,Noi
+161,60.0,18.0,5,23,Chocolate,CHO
+162,66.0,18.0,5,24,Black,Noi
+163,72.0,18.0,5,20,Dark green,VEF
+164,78.0,18.0,5,10,Blue,BEU
+165,84.0,18.0,5,20,Dark green,VEF
+166,90.0,18.0,5,20,Dark green,VEF
+167,96.0,18.0,5,21,Australian green,VEA
+168,102.0,18.0,5,24,Black,Noi
+169,108.0,18.0,5,24,Black,Noi
+170,114.0,18.0,5,24,Black,Noi
+171,120.0,18.0,5,24,Black,Noi
+172,126.0,18.0,5,24,Black,Noi
+173,132.0,18.0,5,24,Black,Noi
+174,138.0,18.0,5,24,Black,Noi
+175,144.0,18.0,5,24,Black,Noi
+176,150.0,18.0,5,24,Black,Noi
+177,156.0,18.0,5,24,Black,Noi
+178,162.0,18.0,5,24,Black,Noi
+179,168.0,18.0,5,24,Black,Noi
+180,174.0,18.0,5,24,Black,Noi
+181,180.0,18.0,5,24,Black,Noi
+182,186.0,18.0,5,24,Black,Noi
+183,192.0,18.0,5,24,Black,Noi
+184,198.0,18.0,5,24,Black,Noi
+185,204.0,18.0,5,24,Black,Noi
+186,210.0,18.0,5,24,Black,Noi
+187,216.0,18.0,5,23,Chocolate,CHO
+188,222.0,18.0,5,23,Chocolate,CHO
+189,228.0,18.0,5,24,Black,Noi
+190,234.0,18.0,5,24,Black,Noi
+191,240.0,18.0,5,24,Black,Noi
+192,246.0,18.0,5,24,Black,Noi
+193,252.0,18.0,5,24,Black,Noi
+194,258.0,18.0,5,24,Black,Noi
+195,264.0,18.0,5,24,Black,Noi
+196,270.0,18.0,5,23,Chocolate,CHO
+197,276.0,18.0,5,21,Australian green,VEA
+198,282.0,18.0,5,29,Charcoal,Ant
+199,288.0,18.0,5,21,Australian green,VEA
+200,294.0,18.0,5,29,Charcoal,Ant
+201,0.0,24.0,5,24,Black,Noi
+202,6.0,24.0,5,23,Chocolate,CHO
+203,12.0,24.0,5,23,Chocolate,CHO
+204,18.0,24.0,5,23,Chocolate,CHO
+205,24.0,24.0,5,22,Toffee,CAR
+206,30.0,24.0,5,31,Yellow,JAU
+207,36.0,24.0,5,31,Yellow,JAU
+208,42.0,24.0,5,23,Chocolate,CHO
+209,48.0,24.0,5,24,Black,Noi
+210,54.0,24.0,5,23,Chocolate,CHO
+211,60.0,24.0,5,20,Dark green,VEF
+212,66.0,24.0,5,11,Dark blue,BEF
+213,72.0,24.0,5,20,Dark green,VEF
+214,78.0,24.0,5,22,Toffee,CAR
+215,84.0,24.0,5,22,Toffee,CAR
+216,90.0,24.0,5,22,Toffee,CAR
+217,96.0,24.0,5,22,Toffee,CAR
+218,102.0,24.0,5,22,Toffee,CAR
+219,108.0,24.0,5,23,Chocolate,CHO
+220,114.0,24.0,5,24,Black,Noi
+221,120.0,24.0,5,24,Black,Noi
+222,126.0,24.0,5,24,Black,Noi
+223,132.0,24.0,5,24,Black,Noi
+224,138.0,24.0,5,24,Black,Noi
+225,144.0,24.0,5,24,Black,Noi
+226,150.0,24.0,5,24,Black,Noi
+227,156.0,24.0,5,24,Black,Noi
+228,162.0,24.0,5,24,Black,Noi
+229,168.0,24.0,5,23,Chocolate,CHO
+230,174.0,24.0,5,24,Black,Noi
+231,180.0,24.0,5,24,Black,Noi
+232,186.0,24.0,5,23,Chocolate,CHO
+233,192.0,24.0,5,23,Chocolate,CHO
+234,198.0,24.0,5,23,Chocolate,CHO
+235,204.0,24.0,5,24,Black,Noi
+236,210.0,24.0,5,24,Black,Noi
+237,216.0,24.0,5,23,Chocolate,CHO
+238,222.0,24.0,5,23,Chocolate,CHO
+239,228.0,24.0,5,24,Black,Noi
+240,234.0,24.0,5,23,Chocolate,CHO
+241,240.0,24.0,5,24,Black,Noi
+242,246.0,24.0,5,24,Black,Noi
+243,252.0,24.0,5,24,Black,Noi
+244,258.0,24.0,5,24,Black,Noi
+245,264.0,24.0,5,24,Black,Noi
+246,270.0,24.0,5,23,Chocolate,CHO
+247,276.0,24.0,5,23,Chocolate,CHO
+248,282.0,24.0,5,21,Australian green,VEA
+249,288.0,24.0,5,21,Australian green,VEA
+250,294.0,24.0,5,21,Australian green,VEA
+251,0.0,30.0,5,24,Black,Noi
+252,6.0,30.0,5,24,Black,Noi
+253,12.0,30.0,5,24,Black,Noi
+254,18.0,30.0,5,23,Chocolate,CHO
+255,24.0,30.0,5,22,Toffee,CAR
+256,30.0,30.0,5,22,Toffee,CAR
+257,36.0,30.0,5,21,Australian green,VEA
+258,42.0,30.0,5,21,Australian green,VEA
+259,48.0,30.0,5,20,Dark green,VEF
+260,54.0,30.0,5,11,Dark blue,BEF
+261,60.0,30.0,5,20,Dark green,VEF
+262,66.0,30.0,5,22,Toffee,CAR
+263,72.0,30.0,5,22,Toffee,CAR
+264,78.0,30.0,5,5,Parma,Par
+265,84.0,30.0,5,28,Slate,ARD
+266,90.0,30.0,5,28,Slate,ARD
+267,96.0,30.0,5,28,Slate,ARD
+268,102.0,30.0,5,29,Charcoal,Ant
+269,108.0,30.0,5,23,Chocolate,CHO
+270,114.0,30.0,5,23,Chocolate,CHO
+271,120.0,30.0,5,24,Black,Noi
+272,126.0,30.0,5,24,Black,Noi
+273,132.0,30.0,5,23,Chocolate,CHO
+274,138.0,30.0,5,24,Black,Noi
+275,144.0,30.0,5,24,Black,Noi
+276,150.0,30.0,5,24,Black,Noi
+277,156.0,30.0,5,24,Black,Noi
+278,162.0,30.0,5,23,Chocolate,CHO
+279,168.0,30.0,5,23,Chocolate,CHO
+280,174.0,30.0,5,24,Black,Noi
+281,180.0,30.0,5,24,Black,Noi
+282,186.0,30.0,5,23,Chocolate,CHO
+283,192.0,30.0,5,24,Black,Noi
+284,198.0,30.0,5,23,Chocolate,CHO
+285,204.0,30.0,5,24,Black,Noi
+286,210.0,30.0,5,24,Black,Noi
+287,216.0,30.0,5,23,Chocolate,CHO
+288,222.0,30.0,5,23,Chocolate,CHO
+289,228.0,30.0,5,23,Chocolate,CHO
+290,234.0,30.0,5,23,Chocolate,CHO
+291,240.0,30.0,5,24,Black,Noi
+292,246.0,30.0,5,24,Black,Noi
+293,252.0,30.0,5,24,Black,Noi
+294,258.0,30.0,5,24,Black,Noi
+295,264.0,30.0,5,24,Black,Noi
+296,270.0,30.0,5,23,Chocolate,CHO
+297,276.0,30.0,5,23,Chocolate,CHO
+298,282.0,30.0,5,21,Australian green,VEA
+299,288.0,30.0,5,21,Australian green,VEA
+300,294.0,30.0,5,21,Australian green,VEA
+301,0.0,36.0,5,24,Black,Noi
+302,6.0,36.0,5,24,Black,Noi
+303,12.0,36.0,5,24,Black,Noi
+304,18.0,36.0,5,23,Chocolate,CHO
+305,24.0,36.0,5,23,Chocolate,CHO
+306,30.0,36.0,5,23,Chocolate,CHO
+307,36.0,36.0,5,24,Black,Noi
+308,42.0,36.0,5,20,Dark green,VEF
+309,48.0,36.0,5,20,Dark green,VEF
+310,54.0,36.0,5,20,Dark green,VEF
+311,60.0,36.0,5,31,Yellow,JAU
+312,66.0,36.0,5,31,Yellow,JAU
+313,72.0,36.0,5,22,Toffee,CAR
+314,78.0,36.0,5,28,Slate,ARD
+315,84.0,36.0,5,28,Slate,ARD
+316,90.0,36.0,5,28,Slate,ARD
+317,96.0,36.0,5,29,Charcoal,Ant
+318,102.0,36.0,5,28,Slate,ARD
+319,108.0,36.0,5,11,Dark blue,BEF
+320,114.0,36.0,5,24,Black,Noi
+321,120.0,36.0,5,24,Black,Noi
+322,126.0,36.0,5,24,Black,Noi
+323,132.0,36.0,5,24,Black,Noi
+324,138.0,36.0,5,24,Black,Noi
+325,144.0,36.0,5,24,Black,Noi
+326,150.0,36.0,5,24,Black,Noi
+327,156.0,36.0,5,23,Chocolate,CHO
+328,162.0,36.0,5,23,Chocolate,CHO
+329,168.0,36.0,5,23,Chocolate,CHO
+330,174.0,36.0,5,24,Black,Noi
+331,180.0,36.0,5,24,Black,Noi
+332,186.0,36.0,5,23,Chocolate,CHO
+333,192.0,36.0,5,23,Chocolate,CHO
+334,198.0,36.0,5,24,Black,Noi
+335,204.0,36.0,5,23,Chocolate,CHO
+336,210.0,36.0,5,32,Red,ROU
+337,216.0,36.0,5,32,Red,ROU
+338,222.0,36.0,5,32,Red,ROU
+339,228.0,36.0,5,32,Red,ROU
+340,234.0,36.0,5,23,Chocolate,CHO
+341,240.0,36.0,5,23,Chocolate,CHO
+342,246.0,36.0,5,24,Black,Noi
+343,252.0,36.0,5,24,Black,Noi
+344,258.0,36.0,5,24,Black,Noi
+345,264.0,36.0,5,24,Black,Noi
+346,270.0,36.0,5,24,Black,Noi
+347,276.0,36.0,5,23,Chocolate,CHO
+348,282.0,36.0,5,29,Charcoal,Ant
+349,288.0,36.0,5,21,Australian green,VEA
+350,294.0,36.0,5,21,Australian green,VEA
+351,0.0,42.0,5,24,Black,Noi
+352,6.0,42.0,5,24,Black,Noi
+353,12.0,42.0,5,24,Black,Noi
+354,18.0,42.0,5,24,Black,Noi
+355,24.0,42.0,5,23,Chocolate,CHO
+356,30.0,42.0,5,23,Chocolate,CHO
+357,36.0,42.0,5,24,Black,Noi
+358,42.0,42.0,5,20,Dark green,VEF
+359,48.0,42.0,5,11,Dark blue,BEF
+360,54.0,42.0,5,31,Yellow,JAU
+361,60.0,42.0,5,31,Yellow,JAU
+362,66.0,42.0,5,31,Yellow,JAU
+363,72.0,42.0,5,29,Charcoal,Ant
+364,78.0,42.0,5,9,Pale blue,BEP
+365,84.0,42.0,5,28,Slate,ARD
+366,90.0,42.0,5,28,Slate,ARD
+367,96.0,42.0,5,28,Slate,ARD
+368,102.0,42.0,5,12,Blue moon,BEN
+369,108.0,42.0,5,12,Blue moon,BEN
+370,114.0,42.0,5,24,Black,Noi
+371,120.0,42.0,5,24,Black,Noi
+372,126.0,42.0,5,24,Black,Noi
+373,132.0,42.0,5,24,Black,Noi
+374,138.0,42.0,5,24,Black,Noi
+375,144.0,42.0,5,24,Black,Noi
+376,150.0,42.0,5,24,Black,Noi
+377,156.0,42.0,5,23,Chocolate,CHO
+378,162.0,42.0,5,23,Chocolate,CHO
+379,168.0,42.0,5,23,Chocolate,CHO
+380,174.0,42.0,5,24,Black,Noi
+381,180.0,42.0,5,23,Chocolate,CHO
+382,186.0,42.0,5,23,Chocolate,CHO
+383,192.0,42.0,5,23,Chocolate,CHO
+384,198.0,42.0,5,32,Red,ROU
+385,204.0,42.0,5,30,Havana,HAV
+386,210.0,42.0,5,4,Old Pink,RSV
+387,216.0,42.0,5,22,Toffee,CAR
+388,222.0,42.0,5,30,Havana,HAV
+389,228.0,42.0,5,32,Red,ROU
+390,234.0,42.0,5,23,Chocolate,CHO
+391,240.0,42.0,5,24,Black,Noi
+392,246.0,42.0,5,24,Black,Noi
+393,252.0,42.0,5,24,Black,Noi
+394,258.0,42.0,5,24,Black,Noi
+395,264.0,42.0,5,24,Black,Noi
+396,270.0,42.0,5,24,Black,Noi
+397,276.0,42.0,5,23,Chocolate,CHO
+398,282.0,42.0,5,23,Chocolate,CHO
+399,288.0,42.0,5,21,Australian green,VEA
+400,294.0,42.0,5,21,Australian green,VEA
+401,0.0,48.0,5,24,Black,Noi
+402,6.0,48.0,5,24,Black,Noi
+403,12.0,48.0,5,24,Black,Noi
+404,18.0,48.0,5,24,Black,Noi
+405,24.0,48.0,5,24,Black,Noi
+406,30.0,48.0,5,24,Black,Noi
+407,36.0,48.0,5,23,Chocolate,CHO
+408,42.0,48.0,5,20,Dark green,VEF
+409,48.0,48.0,5,21,Australian green,VEA
+410,54.0,48.0,5,31,Yellow,JAU
+411,60.0,48.0,5,31,Yellow,JAU
+412,66.0,48.0,5,23,Chocolate,CHO
+413,72.0,48.0,5,9,Pale blue,BEP
+414,78.0,48.0,5,5,Parma,Par
+415,84.0,48.0,5,5,Parma,Par
+416,90.0,48.0,5,24,Black,Noi
+417,96.0,48.0,5,24,Black,Noi
+418,102.0,48.0,5,24,Black,Noi
+419,108.0,48.0,5,24,Black,Noi
+420,114.0,48.0,5,24,Black,Noi
+421,120.0,48.0,5,24,Black,Noi
+422,126.0,48.0,5,24,Black,Noi
+423,132.0,48.0,5,24,Black,Noi
+424,138.0,48.0,5,24,Black,Noi
+425,144.0,48.0,5,24,Black,Noi
+426,150.0,48.0,5,24,Black,Noi
+427,156.0,48.0,5,23,Chocolate,CHO
+428,162.0,48.0,5,23,Chocolate,CHO
+429,168.0,48.0,5,24,Black,Noi
+430,174.0,48.0,5,24,Black,Noi
+431,180.0,48.0,5,23,Chocolate,CHO
+432,186.0,48.0,5,23,Chocolate,CHO
+433,192.0,48.0,5,32,Red,ROU
+434,198.0,48.0,5,30,Havana,HAV
+435,204.0,48.0,5,4,Old Pink,RSV
+436,210.0,48.0,5,4,Old Pink,RSV
+437,216.0,48.0,5,4,Old Pink,RSV
+438,222.0,48.0,5,22,Toffee,CAR
+439,228.0,48.0,5,32,Red,ROU
+440,234.0,48.0,5,32,Red,ROU
+441,240.0,48.0,5,23,Chocolate,CHO
+442,246.0,48.0,5,24,Black,Noi
+443,252.0,48.0,5,24,Black,Noi
+444,258.0,48.0,5,24,Black,Noi
+445,264.0,48.0,5,24,Black,Noi
+446,270.0,48.0,5,24,Black,Noi
+447,276.0,48.0,5,23,Chocolate,CHO
+448,282.0,48.0,5,21,Australian green,VEA
+449,288.0,48.0,5,21,Australian green,VEA
+450,294.0,48.0,5,21,Australian green,VEA
+451,0.0,54.0,5,24,Black,Noi
+452,6.0,54.0,5,24,Black,Noi
+453,12.0,54.0,5,24,Black,Noi
+454,18.0,54.0,5,24,Black,Noi
+455,24.0,54.0,5,24,Black,Noi
+456,30.0,54.0,5,24,Black,Noi
+457,36.0,54.0,5,24,Black,Noi
+458,42.0,54.0,5,12,Blue moon,BEN
+459,48.0,54.0,5,31,Yellow,JAU
+460,54.0,54.0,5,31,Yellow,JAU
+461,60.0,54.0,5,31,Yellow,JAU
+462,66.0,54.0,5,24,Black,Noi
+463,72.0,54.0,5,24,Black,Noi
+464,78.0,54.0,5,28,Slate,ARD
+465,84.0,54.0,5,24,Black,Noi
+466,90.0,54.0,5,24,Black,Noi
+467,96.0,54.0,5,24,Black,Noi
+468,102.0,54.0,5,24,Black,Noi
+469,108.0,54.0,5,24,Black,Noi
+470,114.0,54.0,5,24,Black,Noi
+471,120.0,54.0,5,24,Black,Noi
+472,126.0,54.0,5,24,Black,Noi
+473,132.0,54.0,5,24,Black,Noi
+474,138.0,54.0,5,24,Black,Noi
+475,144.0,54.0,5,24,Black,Noi
+476,150.0,54.0,5,24,Black,Noi
+477,156.0,54.0,5,24,Black,Noi
+478,162.0,54.0,5,23,Chocolate,CHO
+479,168.0,54.0,5,24,Black,Noi
+480,174.0,54.0,5,24,Black,Noi
+481,180.0,54.0,5,23,Chocolate,CHO
+482,186.0,54.0,5,23,Chocolate,CHO
+483,192.0,54.0,5,32,Red,ROU
+484,198.0,54.0,5,4,Old Pink,RSV
+485,204.0,54.0,5,4,Old Pink,RSV
+486,210.0,54.0,5,4,Old Pink,RSV
+487,216.0,54.0,5,4,Old Pink,RSV
+488,222.0,54.0,5,22,Toffee,CAR
+489,228.0,54.0,5,32,Red,ROU
+490,234.0,54.0,5,32,Red,ROU
+491,240.0,54.0,5,32,Red,ROU
+492,246.0,54.0,5,24,Black,Noi
+493,252.0,54.0,5,24,Black,Noi
+494,258.0,54.0,5,24,Black,Noi
+495,264.0,54.0,5,24,Black,Noi
+496,270.0,54.0,5,24,Black,Noi
+497,276.0,54.0,5,23,Chocolate,CHO
+498,282.0,54.0,5,29,Charcoal,Ant
+499,288.0,54.0,5,21,Australian green,VEA
+500,294.0,54.0,5,21,Australian green,VEA
+501,0.0,60.0,5,24,Black,Noi
+502,6.0,60.0,5,20,Dark green,VEF
+503,12.0,60.0,5,24,Black,Noi
+504,18.0,60.0,5,24,Black,Noi
+505,24.0,60.0,5,23,Chocolate,CHO
+506,30.0,60.0,5,23,Chocolate,CHO
+507,36.0,60.0,5,24,Black,Noi
+508,42.0,60.0,5,11,Dark blue,BEF
+509,48.0,60.0,5,31,Yellow,JAU
+510,54.0,60.0,5,31,Yellow,JAU
+511,60.0,60.0,5,31,Yellow,JAU
+512,66.0,60.0,5,23,Chocolate,CHO
+513,72.0,60.0,5,24,Black,Noi
+514,78.0,60.0,5,24,Black,Noi
+515,84.0,60.0,5,24,Black,Noi
+516,90.0,60.0,5,24,Black,Noi
+517,96.0,60.0,5,24,Black,Noi
+518,102.0,60.0,5,24,Black,Noi
+519,108.0,60.0,5,24,Black,Noi
+520,114.0,60.0,5,24,Black,Noi
+521,120.0,60.0,5,24,Black,Noi
+522,126.0,60.0,5,24,Black,Noi
+523,132.0,60.0,5,24,Black,Noi
+524,138.0,60.0,5,24,Black,Noi
+525,144.0,60.0,5,24,Black,Noi
+526,150.0,60.0,5,24,Black,Noi
+527,156.0,60.0,5,23,Chocolate,CHO
+528,162.0,60.0,5,23,Chocolate,CHO
+529,168.0,60.0,5,23,Chocolate,CHO
+530,174.0,60.0,5,24,Black,Noi
+531,180.0,60.0,5,23,Chocolate,CHO
+532,186.0,60.0,5,23,Chocolate,CHO
+533,192.0,60.0,5,32,Red,ROU
+534,198.0,60.0,5,4,Old Pink,RSV
+535,204.0,60.0,5,4,Old Pink,RSV
+536,210.0,60.0,5,4,Old Pink,RSV
+537,216.0,60.0,5,4,Old Pink,RSV
+538,222.0,60.0,5,4,Old Pink,RSV
+539,228.0,60.0,5,30,Havana,HAV
+540,234.0,60.0,5,32,Red,ROU
+541,240.0,60.0,5,23,Chocolate,CHO
+542,246.0,60.0,5,23,Chocolate,CHO
+543,252.0,60.0,5,24,Black,Noi
+544,258.0,60.0,5,24,Black,Noi
+545,264.0,60.0,5,24,Black,Noi
+546,270.0,60.0,5,24,Black,Noi
+547,276.0,60.0,5,24,Black,Noi
+548,282.0,60.0,5,24,Black,Noi
+549,288.0,60.0,5,21,Australian green,VEA
+550,294.0,60.0,5,21,Australian green,VEA
+551,0.0,66.0,5,23,Chocolate,CHO
+552,6.0,66.0,5,20,Dark green,VEF
+553,12.0,66.0,5,24,Black,Noi
+554,18.0,66.0,5,24,Black,Noi
+555,24.0,66.0,5,24,Black,Noi
+556,30.0,66.0,5,24,Black,Noi
+557,36.0,66.0,5,24,Black,Noi
+558,42.0,66.0,5,31,Yellow,JAU
+559,48.0,66.0,5,31,Yellow,JAU
+560,54.0,66.0,5,31,Yellow,JAU
+561,60.0,66.0,5,31,Yellow,JAU
+562,66.0,66.0,5,22,Toffee,CAR
+563,72.0,66.0,5,24,Black,Noi
+564,78.0,66.0,5,24,Black,Noi
+565,84.0,66.0,5,24,Black,Noi
+566,90.0,66.0,5,24,Black,Noi
+567,96.0,66.0,5,24,Black,Noi
+568,102.0,66.0,5,24,Black,Noi
+569,108.0,66.0,5,24,Black,Noi
+570,114.0,66.0,5,24,Black,Noi
+571,120.0,66.0,5,24,Black,Noi
+572,126.0,66.0,5,24,Black,Noi
+573,132.0,66.0,5,24,Black,Noi
+574,138.0,66.0,5,24,Black,Noi
+575,144.0,66.0,5,24,Black,Noi
+576,150.0,66.0,5,23,Chocolate,CHO
+577,156.0,66.0,5,23,Chocolate,CHO
+578,162.0,66.0,5,23,Chocolate,CHO
+579,168.0,66.0,5,23,Chocolate,CHO
+580,174.0,66.0,5,24,Black,Noi
+581,180.0,66.0,5,23,Chocolate,CHO
+582,186.0,66.0,5,23,Chocolate,CHO
+583,192.0,66.0,5,32,Red,ROU
+584,198.0,66.0,5,4,Old Pink,RSV
+585,204.0,66.0,5,4,Old Pink,RSV
+586,210.0,66.0,5,4,Old Pink,RSV
+587,216.0,66.0,5,4,Old Pink,RSV
+588,222.0,66.0,5,30,Havana,HAV
+589,228.0,66.0,5,23,Chocolate,CHO
+590,234.0,66.0,5,23,Chocolate,CHO
+591,240.0,66.0,5,32,Red,ROU
+592,246.0,66.0,5,23,Chocolate,CHO
+593,252.0,66.0,5,23,Chocolate,CHO
+594,258.0,66.0,5,24,Black,Noi
+595,264.0,66.0,5,24,Black,Noi
+596,270.0,66.0,5,24,Black,Noi
+597,276.0,66.0,5,23,Chocolate,CHO
+598,282.0,66.0,5,23,Chocolate,CHO
+599,288.0,66.0,5,23,Chocolate,CHO
+600,294.0,66.0,5,21,Australian green,VEA
+601,0.0,72.0,5,24,Black,Noi
+602,6.0,72.0,5,20,Dark green,VEF
+603,12.0,72.0,5,20,Dark green,VEF
+604,18.0,72.0,5,20,Dark green,VEF
+605,24.0,72.0,5,20,Dark green,VEF
+606,30.0,72.0,5,24,Black,Noi
+607,36.0,72.0,5,20,Dark green,VEF
+608,42.0,72.0,5,31,Yellow,JAU
+609,48.0,72.0,5,31,Yellow,JAU
+610,54.0,72.0,5,31,Yellow,JAU
+611,60.0,72.0,5,31,Yellow,JAU
+612,66.0,72.0,5,22,Toffee,CAR
+613,72.0,72.0,5,23,Chocolate,CHO
+614,78.0,72.0,5,22,Toffee,CAR
+615,84.0,72.0,5,24,Black,Noi
+616,90.0,72.0,5,24,Black,Noi
+617,96.0,72.0,5,24,Black,Noi
+618,102.0,72.0,5,24,Black,Noi
+619,108.0,72.0,5,24,Black,Noi
+620,114.0,72.0,5,24,Black,Noi
+621,120.0,72.0,5,24,Black,Noi
+622,126.0,72.0,5,24,Black,Noi
+623,132.0,72.0,5,24,Black,Noi
+624,138.0,72.0,5,24,Black,Noi
+625,144.0,72.0,5,24,Black,Noi
+626,150.0,72.0,5,23,Chocolate,CHO
+627,156.0,72.0,5,23,Chocolate,CHO
+628,162.0,72.0,5,23,Chocolate,CHO
+629,168.0,72.0,5,23,Chocolate,CHO
+630,174.0,72.0,5,24,Black,Noi
+631,180.0,72.0,5,23,Chocolate,CHO
+632,186.0,72.0,5,23,Chocolate,CHO
+633,192.0,72.0,5,23,Chocolate,CHO
+634,198.0,72.0,5,23,Chocolate,CHO
+635,204.0,72.0,5,32,Red,ROU
+636,210.0,72.0,5,4,Old Pink,RSV
+637,216.0,72.0,5,4,Old Pink,RSV
+638,222.0,72.0,5,32,Red,ROU
+639,228.0,72.0,5,32,Red,ROU
+640,234.0,72.0,5,23,Chocolate,CHO
+641,240.0,72.0,5,24,Black,Noi
+642,246.0,72.0,5,23,Chocolate,CHO
+643,252.0,72.0,5,23,Chocolate,CHO
+644,258.0,72.0,5,23,Chocolate,CHO
+645,264.0,72.0,5,24,Black,Noi
+646,270.0,72.0,5,24,Black,Noi
+647,276.0,72.0,5,23,Chocolate,CHO
+648,282.0,72.0,5,23,Chocolate,CHO
+649,288.0,72.0,5,23,Chocolate,CHO
+650,294.0,72.0,5,21,Australian green,VEA
+651,0.0,78.0,5,20,Dark green,VEF
+652,6.0,78.0,5,20,Dark green,VEF
+653,12.0,78.0,5,24,Black,Noi
+654,18.0,78.0,5,20,Dark green,VEF
+655,24.0,78.0,5,20,Dark green,VEF
+656,30.0,78.0,5,12,Blue moon,BEN
+657,36.0,78.0,5,31,Yellow,JAU
+658,42.0,78.0,5,31,Yellow,JAU
+659,48.0,78.0,5,31,Yellow,JAU
+660,54.0,78.0,5,31,Yellow,JAU
+661,60.0,78.0,5,31,Yellow,JAU
+662,66.0,78.0,5,31,Yellow,JAU
+663,72.0,78.0,5,31,Yellow,JAU
+664,78.0,78.0,5,31,Yellow,JAU
+665,84.0,78.0,5,12,Blue moon,BEN
+666,90.0,78.0,5,12,Blue moon,BEN
+667,96.0,78.0,5,12,Blue moon,BEN
+668,102.0,78.0,5,24,Black,Noi
+669,108.0,78.0,5,24,Black,Noi
+670,114.0,78.0,5,24,Black,Noi
+671,120.0,78.0,5,23,Chocolate,CHO
+672,126.0,78.0,5,23,Chocolate,CHO
+673,132.0,78.0,5,24,Black,Noi
+674,138.0,78.0,5,24,Black,Noi
+675,144.0,78.0,5,24,Black,Noi
+676,150.0,78.0,5,23,Chocolate,CHO
+677,156.0,78.0,5,23,Chocolate,CHO
+678,162.0,78.0,5,23,Chocolate,CHO
+679,168.0,78.0,5,23,Chocolate,CHO
+680,174.0,78.0,5,24,Black,Noi
+681,180.0,78.0,5,23,Chocolate,CHO
+682,186.0,78.0,5,23,Chocolate,CHO
+683,192.0,78.0,5,23,Chocolate,CHO
+684,198.0,78.0,5,23,Chocolate,CHO
+685,204.0,78.0,5,23,Chocolate,CHO
+686,210.0,78.0,5,30,Havana,HAV
+687,216.0,78.0,5,4,Old Pink,RSV
+688,222.0,78.0,5,23,Chocolate,CHO
+689,228.0,78.0,5,32,Red,ROU
+690,234.0,78.0,5,30,Havana,HAV
+691,240.0,78.0,5,23,Chocolate,CHO
+692,246.0,78.0,5,32,Red,ROU
+693,252.0,78.0,5,32,Red,ROU
+694,258.0,78.0,5,23,Chocolate,CHO
+695,264.0,78.0,5,24,Black,Noi
+696,270.0,78.0,5,24,Black,Noi
+697,276.0,78.0,5,29,Charcoal,Ant
+698,282.0,78.0,5,23,Chocolate,CHO
+699,288.0,78.0,5,23,Chocolate,CHO
+700,294.0,78.0,5,27,Grey,GRU
+701,0.0,84.0,5,20,Dark green,VEF
+702,6.0,84.0,5,24,Black,Noi
+703,12.0,84.0,5,24,Black,Noi
+704,18.0,84.0,5,24,Black,Noi
+705,24.0,84.0,5,24,Black,Noi
+706,30.0,84.0,5,21,Australian green,VEA
+707,36.0,84.0,5,31,Yellow,JAU
+708,42.0,84.0,5,31,Yellow,JAU
+709,48.0,84.0,5,31,Yellow,JAU
+710,54.0,84.0,5,31,Yellow,JAU
+711,60.0,84.0,5,31,Yellow,JAU
+712,66.0,84.0,5,31,Yellow,JAU
+713,72.0,84.0,5,31,Yellow,JAU
+714,78.0,84.0,5,12,Blue moon,BEN
+715,84.0,84.0,5,12,Blue moon,BEN
+716,90.0,84.0,5,12,Blue moon,BEN
+717,96.0,84.0,5,12,Blue moon,BEN
+718,102.0,84.0,5,12,Blue moon,BEN
+719,108.0,84.0,5,24,Black,Noi
+720,114.0,84.0,5,24,Black,Noi
+721,120.0,84.0,5,23,Chocolate,CHO
+722,126.0,84.0,5,24,Black,Noi
+723,132.0,84.0,5,24,Black,Noi
+724,138.0,84.0,5,24,Black,Noi
+725,144.0,84.0,5,24,Black,Noi
+726,150.0,84.0,5,23,Chocolate,CHO
+727,156.0,84.0,5,23,Chocolate,CHO
+728,162.0,84.0,5,23,Chocolate,CHO
+729,168.0,84.0,5,23,Chocolate,CHO
+730,174.0,84.0,5,23,Chocolate,CHO
+731,180.0,84.0,5,23,Chocolate,CHO
+732,186.0,84.0,5,32,Red,ROU
+733,192.0,84.0,5,32,Red,ROU
+734,198.0,84.0,5,23,Chocolate,CHO
+735,204.0,84.0,5,32,Red,ROU
+736,210.0,84.0,5,4,Old Pink,RSV
+737,216.0,84.0,5,4,Old Pink,RSV
+738,222.0,84.0,5,32,Red,ROU
+739,228.0,84.0,5,32,Red,ROU
+740,234.0,84.0,5,30,Havana,HAV
+741,240.0,84.0,5,30,Havana,HAV
+742,246.0,84.0,5,32,Red,ROU
+743,252.0,84.0,5,32,Red,ROU
+744,258.0,84.0,5,23,Chocolate,CHO
+745,264.0,84.0,5,24,Black,Noi
+746,270.0,84.0,5,23,Chocolate,CHO
+747,276.0,84.0,5,23,Chocolate,CHO
+748,282.0,84.0,5,21,Australian green,VEA
+749,288.0,84.0,5,29,Charcoal,Ant
+750,294.0,84.0,5,27,Grey,GRU
+751,0.0,90.0,5,24,Black,Noi
+752,6.0,90.0,5,24,Black,Noi
+753,12.0,90.0,5,24,Black,Noi
+754,18.0,90.0,5,24,Black,Noi
+755,24.0,90.0,5,12,Blue moon,BEN
+756,30.0,90.0,5,22,Toffee,CAR
+757,36.0,90.0,5,31,Yellow,JAU
+758,42.0,90.0,5,31,Yellow,JAU
+759,48.0,90.0,5,31,Yellow,JAU
+760,54.0,90.0,5,31,Yellow,JAU
+761,60.0,90.0,5,31,Yellow,JAU
+762,66.0,90.0,5,31,Yellow,JAU
+763,72.0,90.0,5,31,Yellow,JAU
+764,78.0,90.0,5,12,Blue moon,BEN
+765,84.0,90.0,5,12,Blue moon,BEN
+766,90.0,90.0,5,12,Blue moon,BEN
+767,96.0,90.0,5,12,Blue moon,BEN
+768,102.0,90.0,5,12,Blue moon,BEN
+769,108.0,90.0,5,12,Blue moon,BEN
+770,114.0,90.0,5,24,Black,Noi
+771,120.0,90.0,5,24,Black,Noi
+772,126.0,90.0,5,24,Black,Noi
+773,132.0,90.0,5,24,Black,Noi
+774,138.0,90.0,5,24,Black,Noi
+775,144.0,90.0,5,24,Black,Noi
+776,150.0,90.0,5,23,Chocolate,CHO
+777,156.0,90.0,5,23,Chocolate,CHO
+778,162.0,90.0,5,23,Chocolate,CHO
+779,168.0,90.0,5,23,Chocolate,CHO
+780,174.0,90.0,5,23,Chocolate,CHO
+781,180.0,90.0,5,23,Chocolate,CHO
+782,186.0,90.0,5,32,Red,ROU
+783,192.0,90.0,5,32,Red,ROU
+784,198.0,90.0,5,4,Old Pink,RSV
+785,204.0,90.0,5,4,Old Pink,RSV
+786,210.0,90.0,5,4,Old Pink,RSV
+787,216.0,90.0,5,4,Old Pink,RSV
+788,222.0,90.0,5,32,Red,ROU
+789,228.0,90.0,5,32,Red,ROU
+790,234.0,90.0,5,30,Havana,HAV
+791,240.0,90.0,5,4,Old Pink,RSV
+792,246.0,90.0,5,32,Red,ROU
+793,252.0,90.0,5,32,Red,ROU
+794,258.0,90.0,5,23,Chocolate,CHO
+795,264.0,90.0,5,23,Chocolate,CHO
+796,270.0,90.0,5,23,Chocolate,CHO
+797,276.0,90.0,5,23,Chocolate,CHO
+798,282.0,90.0,5,21,Australian green,VEA
+799,288.0,90.0,5,29,Charcoal,Ant
+800,294.0,90.0,5,27,Grey,GRU
+801,0.0,96.0,5,24,Black,Noi
+802,6.0,96.0,5,24,Black,Noi
+803,12.0,96.0,5,24,Black,Noi
+804,18.0,96.0,5,24,Black,Noi
+805,24.0,96.0,5,12,Blue moon,BEN
+806,30.0,96.0,5,32,Red,ROU
+807,36.0,96.0,5,31,Yellow,JAU
+808,42.0,96.0,5,31,Yellow,JAU
+809,48.0,96.0,5,31,Yellow,JAU
+810,54.0,96.0,5,31,Yellow,JAU
+811,60.0,96.0,5,31,Yellow,JAU
+812,66.0,96.0,5,31,Yellow,JAU
+813,72.0,96.0,5,31,Yellow,JAU
+814,78.0,96.0,5,24,Black,Noi
+815,84.0,96.0,5,12,Blue moon,BEN
+816,90.0,96.0,5,12,Blue moon,BEN
+817,96.0,96.0,5,12,Blue moon,BEN
+818,102.0,96.0,5,12,Blue moon,BEN
+819,108.0,96.0,5,12,Blue moon,BEN
+820,114.0,96.0,5,24,Black,Noi
+821,120.0,96.0,5,24,Black,Noi
+822,126.0,96.0,5,24,Black,Noi
+823,132.0,96.0,5,24,Black,Noi
+824,138.0,96.0,5,24,Black,Noi
+825,144.0,96.0,5,24,Black,Noi
+826,150.0,96.0,5,24,Black,Noi
+827,156.0,96.0,5,23,Chocolate,CHO
+828,162.0,96.0,5,23,Chocolate,CHO
+829,168.0,96.0,5,23,Chocolate,CHO
+830,174.0,96.0,5,23,Chocolate,CHO
+831,180.0,96.0,5,23,Chocolate,CHO
+832,186.0,96.0,5,32,Red,ROU
+833,192.0,96.0,5,22,Toffee,CAR
+834,198.0,96.0,5,4,Old Pink,RSV
+835,204.0,96.0,5,4,Old Pink,RSV
+836,210.0,96.0,5,4,Old Pink,RSV
+837,216.0,96.0,5,4,Old Pink,RSV
+838,222.0,96.0,5,32,Red,ROU
+839,228.0,96.0,5,23,Chocolate,CHO
+840,234.0,96.0,5,30,Havana,HAV
+841,240.0,96.0,5,30,Havana,HAV
+842,246.0,96.0,5,32,Red,ROU
+843,252.0,96.0,5,32,Red,ROU
+844,258.0,96.0,5,23,Chocolate,CHO
+845,264.0,96.0,5,23,Chocolate,CHO
+846,270.0,96.0,5,29,Charcoal,Ant
+847,276.0,96.0,5,23,Chocolate,CHO
+848,282.0,96.0,5,21,Australian green,VEA
+849,288.0,96.0,5,29,Charcoal,Ant
+850,294.0,96.0,5,27,Grey,GRU
+851,0.0,102.0,5,24,Black,Noi
+852,6.0,102.0,5,24,Black,Noi
+853,12.0,102.0,5,24,Black,Noi
+854,18.0,102.0,5,24,Black,Noi
+855,24.0,102.0,5,12,Blue moon,BEN
+856,30.0,102.0,5,32,Red,ROU
+857,36.0,102.0,5,31,Yellow,JAU
+858,42.0,102.0,5,31,Yellow,JAU
+859,48.0,102.0,5,31,Yellow,JAU
+860,54.0,102.0,5,31,Yellow,JAU
+861,60.0,102.0,5,31,Yellow,JAU
+862,66.0,102.0,5,31,Yellow,JAU
+863,72.0,102.0,5,31,Yellow,JAU
+864,78.0,102.0,5,23,Chocolate,CHO
+865,84.0,102.0,5,12,Blue moon,BEN
+866,90.0,102.0,5,12,Blue moon,BEN
+867,96.0,102.0,5,12,Blue moon,BEN
+868,102.0,102.0,5,12,Blue moon,BEN
+869,108.0,102.0,5,12,Blue moon,BEN
+870,114.0,102.0,5,24,Black,Noi
+871,120.0,102.0,5,24,Black,Noi
+872,126.0,102.0,5,24,Black,Noi
+873,132.0,102.0,5,24,Black,Noi
+874,138.0,102.0,5,24,Black,Noi
+875,144.0,102.0,5,24,Black,Noi
+876,150.0,102.0,5,24,Black,Noi
+877,156.0,102.0,5,23,Chocolate,CHO
+878,162.0,102.0,5,23,Chocolate,CHO
+879,168.0,102.0,5,23,Chocolate,CHO
+880,174.0,102.0,5,23,Chocolate,CHO
+881,180.0,102.0,5,23,Chocolate,CHO
+882,186.0,102.0,5,23,Chocolate,CHO
+883,192.0,102.0,5,22,Toffee,CAR
+884,198.0,102.0,5,4,Old Pink,RSV
+885,204.0,102.0,5,4,Old Pink,RSV
+886,210.0,102.0,5,4,Old Pink,RSV
+887,216.0,102.0,5,30,Havana,HAV
+888,222.0,102.0,5,32,Red,ROU
+889,228.0,102.0,5,32,Red,ROU
+890,234.0,102.0,5,32,Red,ROU
+891,240.0,102.0,5,30,Havana,HAV
+892,246.0,102.0,5,32,Red,ROU
+893,252.0,102.0,5,23,Chocolate,CHO
+894,258.0,102.0,5,23,Chocolate,CHO
+895,264.0,102.0,5,23,Chocolate,CHO
+896,270.0,102.0,5,21,Australian green,VEA
+897,276.0,102.0,5,23,Chocolate,CHO
+898,282.0,102.0,5,21,Australian green,VEA
+899,288.0,102.0,5,27,Grey,GRU
+900,294.0,102.0,5,27,Grey,GRU
+901,0.0,108.0,5,24,Black,Noi
+902,6.0,108.0,5,24,Black,Noi
+903,12.0,108.0,5,24,Black,Noi
+904,18.0,108.0,5,24,Black,Noi
+905,24.0,108.0,5,12,Blue moon,BEN
+906,30.0,108.0,5,23,Chocolate,CHO
+907,36.0,108.0,5,31,Yellow,JAU
+908,42.0,108.0,5,31,Yellow,JAU
+909,48.0,108.0,5,31,Yellow,JAU
+910,54.0,108.0,5,31,Yellow,JAU
+911,60.0,108.0,5,31,Yellow,JAU
+912,66.0,108.0,5,31,Yellow,JAU
+913,72.0,108.0,5,31,Yellow,JAU
+914,78.0,108.0,5,22,Toffee,CAR
+915,84.0,108.0,5,12,Blue moon,BEN
+916,90.0,108.0,5,12,Blue moon,BEN
+917,96.0,108.0,5,12,Blue moon,BEN
+918,102.0,108.0,5,12,Blue moon,BEN
+919,108.0,108.0,5,12,Blue moon,BEN
+920,114.0,108.0,5,12,Blue moon,BEN
+921,120.0,108.0,5,20,Dark green,VEF
+922,126.0,108.0,5,20,Dark green,VEF
+923,132.0,108.0,5,20,Dark green,VEF
+924,138.0,108.0,5,24,Black,Noi
+925,144.0,108.0,5,24,Black,Noi
+926,150.0,108.0,5,23,Chocolate,CHO
+927,156.0,108.0,5,23,Chocolate,CHO
+928,162.0,108.0,5,23,Chocolate,CHO
+929,168.0,108.0,5,23,Chocolate,CHO
+930,174.0,108.0,5,23,Chocolate,CHO
+931,180.0,108.0,5,23,Chocolate,CHO
+932,186.0,108.0,5,23,Chocolate,CHO
+933,192.0,108.0,5,30,Havana,HAV
+934,198.0,108.0,5,4,Old Pink,RSV
+935,204.0,108.0,5,4,Old Pink,RSV
+936,210.0,108.0,5,4,Old Pink,RSV
+937,216.0,108.0,5,4,Old Pink,RSV
+938,222.0,108.0,5,30,Havana,HAV
+939,228.0,108.0,5,32,Red,ROU
+940,234.0,108.0,5,32,Red,ROU
+941,240.0,108.0,5,32,Red,ROU
+942,246.0,108.0,5,32,Red,ROU
+943,252.0,108.0,5,23,Chocolate,CHO
+944,258.0,108.0,5,23,Chocolate,CHO
+945,264.0,108.0,5,23,Chocolate,CHO
+946,270.0,108.0,5,21,Australian green,VEA
+947,276.0,108.0,5,23,Chocolate,CHO
+948,282.0,108.0,5,21,Australian green,VEA
+949,288.0,108.0,5,27,Grey,GRU
+950,294.0,108.0,5,27,Grey,GRU
+951,0.0,114.0,5,24,Black,Noi
+952,6.0,114.0,5,24,Black,Noi
+953,12.0,114.0,5,24,Black,Noi
+954,18.0,114.0,5,24,Black,Noi
+955,24.0,114.0,5,12,Blue moon,BEN
+956,30.0,114.0,5,24,Black,Noi
+957,36.0,114.0,5,31,Yellow,JAU
+958,42.0,114.0,5,31,Yellow,JAU
+959,48.0,114.0,5,31,Yellow,JAU
+960,54.0,114.0,5,31,Yellow,JAU
+961,60.0,114.0,5,31,Yellow,JAU
+962,66.0,114.0,5,31,Yellow,JAU
+963,72.0,114.0,5,31,Yellow,JAU
+964,78.0,114.0,5,22,Toffee,CAR
+965,84.0,114.0,5,12,Blue moon,BEN
+966,90.0,114.0,5,12,Blue moon,BEN
+967,96.0,114.0,5,12,Blue moon,BEN
+968,102.0,114.0,5,12,Blue moon,BEN
+969,108.0,114.0,5,12,Blue moon,BEN
+970,114.0,114.0,5,12,Blue moon,BEN
+971,120.0,114.0,5,24,Black,Noi
+972,126.0,114.0,5,20,Dark green,VEF
+973,132.0,114.0,5,20,Dark green,VEF
+974,138.0,114.0,5,21,Australian green,VEA
+975,144.0,114.0,5,24,Black,Noi
+976,150.0,114.0,5,23,Chocolate,CHO
+977,156.0,114.0,5,23,Chocolate,CHO
+978,162.0,114.0,5,23,Chocolate,CHO
+979,168.0,114.0,5,23,Chocolate,CHO
+980,174.0,114.0,5,23,Chocolate,CHO
+981,180.0,114.0,5,23,Chocolate,CHO
+982,186.0,114.0,5,23,Chocolate,CHO
+983,192.0,114.0,5,23,Chocolate,CHO
+984,198.0,114.0,5,22,Toffee,CAR
+985,204.0,114.0,5,4,Old Pink,RSV
+986,210.0,114.0,5,4,Old Pink,RSV
+987,216.0,114.0,5,32,Red,ROU
+988,222.0,114.0,5,32,Red,ROU
+989,228.0,114.0,5,32,Red,ROU
+990,234.0,114.0,5,32,Red,ROU
+991,240.0,114.0,5,32,Red,ROU
+992,246.0,114.0,5,32,Red,ROU
+993,252.0,114.0,5,23,Chocolate,CHO
+994,258.0,114.0,5,23,Chocolate,CHO
+995,264.0,114.0,5,23,Chocolate,CHO
+996,270.0,114.0,5,21,Australian green,VEA
+997,276.0,114.0,5,23,Chocolate,CHO
+998,282.0,114.0,5,27,Grey,GRU
+999,288.0,114.0,5,27,Grey,GRU
+1000,294.0,114.0,5,27,Grey,GRU
+1001,0.0,120.0,5,24,Black,Noi
+1002,6.0,120.0,5,24,Black,Noi
+1003,12.0,120.0,5,24,Black,Noi
+1004,18.0,120.0,5,24,Black,Noi
+1005,24.0,120.0,5,24,Black,Noi
+1006,30.0,120.0,5,24,Black,Noi
+1007,36.0,120.0,5,31,Yellow,JAU
+1008,42.0,120.0,5,31,Yellow,JAU
+1009,48.0,120.0,5,31,Yellow,JAU
+1010,54.0,120.0,5,31,Yellow,JAU
+1011,60.0,120.0,5,31,Yellow,JAU
+1012,66.0,120.0,5,31,Yellow,JAU
+1013,72.0,120.0,5,31,Yellow,JAU
+1014,78.0,120.0,5,22,Toffee,CAR
+1015,84.0,120.0,5,12,Blue moon,BEN
+1016,90.0,120.0,5,12,Blue moon,BEN
+1017,96.0,120.0,5,12,Blue moon,BEN
+1018,102.0,120.0,5,12,Blue moon,BEN
+1019,108.0,120.0,5,12,Blue moon,BEN
+1020,114.0,120.0,5,12,Blue moon,BEN
+1021,120.0,120.0,5,24,Black,Noi
+1022,126.0,120.0,5,24,Black,Noi
+1023,132.0,120.0,5,21,Australian green,VEA
+1024,138.0,120.0,5,21,Australian green,VEA
+1025,144.0,120.0,5,24,Black,Noi
+1026,150.0,120.0,5,24,Black,Noi
+1027,156.0,120.0,5,23,Chocolate,CHO
+1028,162.0,120.0,5,23,Chocolate,CHO
+1029,168.0,120.0,5,23,Chocolate,CHO
+1030,174.0,120.0,5,23,Chocolate,CHO
+1031,180.0,120.0,5,23,Chocolate,CHO
+1032,186.0,120.0,5,23,Chocolate,CHO
+1033,192.0,120.0,5,23,Chocolate,CHO
+1034,198.0,120.0,5,30,Havana,HAV
+1035,204.0,120.0,5,22,Toffee,CAR
+1036,210.0,120.0,5,4,Old Pink,RSV
+1037,216.0,120.0,5,32,Red,ROU
+1038,222.0,120.0,5,32,Red,ROU
+1039,228.0,120.0,5,32,Red,ROU
+1040,234.0,120.0,5,32,Red,ROU
+1041,240.0,120.0,5,32,Red,ROU
+1042,246.0,120.0,5,23,Chocolate,CHO
+1043,252.0,120.0,5,23,Chocolate,CHO
+1044,258.0,120.0,5,23,Chocolate,CHO
+1045,264.0,120.0,5,21,Australian green,VEA
+1046,270.0,120.0,5,21,Australian green,VEA
+1047,276.0,120.0,5,29,Charcoal,Ant
+1048,282.0,120.0,5,27,Grey,GRU
+1049,288.0,120.0,5,27,Grey,GRU
+1050,294.0,120.0,5,27,Grey,GRU
+1051,0.0,126.0,5,24,Black,Noi
+1052,6.0,126.0,5,24,Black,Noi
+1053,12.0,126.0,5,24,Black,Noi
+1054,18.0,126.0,5,24,Black,Noi
+1055,24.0,126.0,5,24,Black,Noi
+1056,30.0,126.0,5,24,Black,Noi
+1057,36.0,126.0,5,22,Toffee,CAR
+1058,42.0,126.0,5,31,Yellow,JAU
+1059,48.0,126.0,5,31,Yellow,JAU
+1060,54.0,126.0,5,31,Yellow,JAU
+1061,60.0,126.0,5,31,Yellow,JAU
+1062,66.0,126.0,5,31,Yellow,JAU
+1063,72.0,126.0,5,31,Yellow,JAU
+1064,78.0,126.0,5,31,Yellow,JAU
+1065,84.0,126.0,5,24,Black,Noi
+1066,90.0,126.0,5,12,Blue moon,BEN
+1067,96.0,126.0,5,12,Blue moon,BEN
+1068,102.0,126.0,5,12,Blue moon,BEN
+1069,108.0,126.0,5,12,Blue moon,BEN
+1070,114.0,126.0,5,12,Blue moon,BEN
+1071,120.0,126.0,5,24,Black,Noi
+1072,126.0,126.0,5,24,Black,Noi
+1073,132.0,126.0,5,24,Black,Noi
+1074,138.0,126.0,5,24,Black,Noi
+1075,144.0,126.0,5,24,Black,Noi
+1076,150.0,126.0,5,24,Black,Noi
+1077,156.0,126.0,5,23,Chocolate,CHO
+1078,162.0,126.0,5,23,Chocolate,CHO
+1079,168.0,126.0,5,23,Chocolate,CHO
+1080,174.0,126.0,5,23,Chocolate,CHO
+1081,180.0,126.0,5,23,Chocolate,CHO
+1082,186.0,126.0,5,23,Chocolate,CHO
+1083,192.0,126.0,5,23,Chocolate,CHO
+1084,198.0,126.0,5,23,Chocolate,CHO
+1085,204.0,126.0,5,22,Toffee,CAR
+1086,210.0,126.0,5,4,Old Pink,RSV
+1087,216.0,126.0,5,22,Toffee,CAR
+1088,222.0,126.0,5,30,Havana,HAV
+1089,228.0,126.0,5,30,Havana,HAV
+1090,234.0,126.0,5,30,Havana,HAV
+1091,240.0,126.0,5,32,Red,ROU
+1092,246.0,126.0,5,23,Chocolate,CHO
+1093,252.0,126.0,5,23,Chocolate,CHO
+1094,258.0,126.0,5,21,Australian green,VEA
+1095,264.0,126.0,5,21,Australian green,VEA
+1096,270.0,126.0,5,29,Charcoal,Ant
+1097,276.0,126.0,5,21,Australian green,VEA
+1098,282.0,126.0,5,27,Grey,GRU
+1099,288.0,126.0,5,27,Grey,GRU
+1100,294.0,126.0,5,27,Grey,GRU
+1101,0.0,132.0,5,24,Black,Noi
+1102,6.0,132.0,5,24,Black,Noi
+1103,12.0,132.0,5,24,Black,Noi
+1104,18.0,132.0,5,24,Black,Noi
+1105,24.0,132.0,5,24,Black,Noi
+1106,30.0,132.0,5,24,Black,Noi
+1107,36.0,132.0,5,32,Red,ROU
+1108,42.0,132.0,5,31,Yellow,JAU
+1109,48.0,132.0,5,31,Yellow,JAU
+1110,54.0,132.0,5,31,Yellow,JAU
+1111,60.0,132.0,5,31,Yellow,JAU
+1112,66.0,132.0,5,31,Yellow,JAU
+1113,72.0,132.0,5,31,Yellow,JAU
+1114,78.0,132.0,5,31,Yellow,JAU
+1115,84.0,132.0,5,32,Red,ROU
+1116,90.0,132.0,5,12,Blue moon,BEN
+1117,96.0,132.0,5,12,Blue moon,BEN
+1118,102.0,132.0,5,12,Blue moon,BEN
+1119,108.0,132.0,5,12,Blue moon,BEN
+1120,114.0,132.0,5,12,Blue moon,BEN
+1121,120.0,132.0,5,12,Blue moon,BEN
+1122,126.0,132.0,5,24,Black,Noi
+1123,132.0,132.0,5,24,Black,Noi
+1124,138.0,132.0,5,24,Black,Noi
+1125,144.0,132.0,5,24,Black,Noi
+1126,150.0,132.0,5,23,Chocolate,CHO
+1127,156.0,132.0,5,23,Chocolate,CHO
+1128,162.0,132.0,5,23,Chocolate,CHO
+1129,168.0,132.0,5,23,Chocolate,CHO
+1130,174.0,132.0,5,23,Chocolate,CHO
+1131,180.0,132.0,5,23,Chocolate,CHO
+1132,186.0,132.0,5,23,Chocolate,CHO
+1133,192.0,132.0,5,23,Chocolate,CHO
+1134,198.0,132.0,5,23,Chocolate,CHO
+1135,204.0,132.0,5,22,Toffee,CAR
+1136,210.0,132.0,5,22,Toffee,CAR
+1137,216.0,132.0,5,4,Old Pink,RSV
+1138,222.0,132.0,5,4,Old Pink,RSV
+1139,228.0,132.0,5,4,Old Pink,RSV
+1140,234.0,132.0,5,32,Red,ROU
+1141,240.0,132.0,5,23,Chocolate,CHO
+1142,246.0,132.0,5,23,Chocolate,CHO
+1143,252.0,132.0,5,23,Chocolate,CHO
+1144,258.0,132.0,5,21,Australian green,VEA
+1145,264.0,132.0,5,21,Australian green,VEA
+1146,270.0,132.0,5,21,Australian green,VEA
+1147,276.0,132.0,5,21,Australian green,VEA
+1148,282.0,132.0,5,27,Grey,GRU
+1149,288.0,132.0,5,27,Grey,GRU
+1150,294.0,132.0,5,27,Grey,GRU
+1151,0.0,138.0,5,24,Black,Noi
+1152,6.0,138.0,5,24,Black,Noi
+1153,12.0,138.0,5,24,Black,Noi
+1154,18.0,138.0,5,24,Black,Noi
+1155,24.0,138.0,5,24,Black,Noi
+1156,30.0,138.0,5,24,Black,Noi
+1157,36.0,138.0,5,24,Black,Noi
+1158,42.0,138.0,5,22,Toffee,CAR
+1159,48.0,138.0,5,31,Yellow,JAU
+1160,54.0,138.0,5,31,Yellow,JAU
+1161,60.0,138.0,5,31,Yellow,JAU
+1162,66.0,138.0,5,22,Toffee,CAR
+1163,72.0,138.0,5,22,Toffee,CAR
+1164,78.0,138.0,5,31,Yellow,JAU
+1165,84.0,138.0,5,22,Toffee,CAR
+1166,90.0,138.0,5,24,Black,Noi
+1167,96.0,138.0,5,12,Blue moon,BEN
+1168,102.0,138.0,5,12,Blue moon,BEN
+1169,108.0,138.0,5,12,Blue moon,BEN
+1170,114.0,138.0,5,12,Blue moon,BEN
+1171,120.0,138.0,5,12,Blue moon,BEN
+1172,126.0,138.0,5,24,Black,Noi
+1173,132.0,138.0,5,24,Black,Noi
+1174,138.0,138.0,5,24,Black,Noi
+1175,144.0,138.0,5,24,Black,Noi
+1176,150.0,138.0,5,24,Black,Noi
+1177,156.0,138.0,5,23,Chocolate,CHO
+1178,162.0,138.0,5,23,Chocolate,CHO
+1179,168.0,138.0,5,23,Chocolate,CHO
+1180,174.0,138.0,5,23,Chocolate,CHO
+1181,180.0,138.0,5,23,Chocolate,CHO
+1182,186.0,138.0,5,23,Chocolate,CHO
+1183,192.0,138.0,5,23,Chocolate,CHO
+1184,198.0,138.0,5,32,Red,ROU
+1185,204.0,138.0,5,22,Toffee,CAR
+1186,210.0,138.0,5,22,Toffee,CAR
+1187,216.0,138.0,5,22,Toffee,CAR
+1188,222.0,138.0,5,30,Havana,HAV
+1189,228.0,138.0,5,30,Havana,HAV
+1190,234.0,138.0,5,32,Red,ROU
+1191,240.0,138.0,5,23,Chocolate,CHO
+1192,246.0,138.0,5,23,Chocolate,CHO
+1193,252.0,138.0,5,23,Chocolate,CHO
+1194,258.0,138.0,5,29,Charcoal,Ant
+1195,264.0,138.0,5,21,Australian green,VEA
+1196,270.0,138.0,5,21,Australian green,VEA
+1197,276.0,138.0,5,27,Grey,GRU
+1198,282.0,138.0,5,27,Grey,GRU
+1199,288.0,138.0,5,27,Grey,GRU
+1200,294.0,138.0,5,21,Australian green,VEA
+1201,0.0,144.0,5,27,Grey,GRU
+1202,6.0,144.0,5,29,Charcoal,Ant
+1203,12.0,144.0,5,24,Black,Noi
+1204,18.0,144.0,5,24,Black,Noi
+1205,24.0,144.0,5,24,Black,Noi
+1206,30.0,144.0,5,24,Black,Noi
+1207,36.0,144.0,5,24,Black,Noi
+1208,42.0,144.0,5,32,Red,ROU
+1209,48.0,144.0,5,31,Yellow,JAU
+1210,54.0,144.0,5,22,Toffee,CAR
+1211,60.0,144.0,5,22,Toffee,CAR
+1212,66.0,144.0,5,22,Toffee,CAR
+1213,72.0,144.0,5,22,Toffee,CAR
+1214,78.0,144.0,5,22,Toffee,CAR
+1215,84.0,144.0,5,31,Yellow,JAU
+1216,90.0,144.0,5,24,Black,Noi
+1217,96.0,144.0,5,12,Blue moon,BEN
+1218,102.0,144.0,5,12,Blue moon,BEN
+1219,108.0,144.0,5,12,Blue moon,BEN
+1220,114.0,144.0,5,12,Blue moon,BEN
+1221,120.0,144.0,5,12,Blue moon,BEN
+1222,126.0,144.0,5,24,Black,Noi
+1223,132.0,144.0,5,24,Black,Noi
+1224,138.0,144.0,5,24,Black,Noi
+1225,144.0,144.0,5,24,Black,Noi
+1226,150.0,144.0,5,24,Black,Noi
+1227,156.0,144.0,5,23,Chocolate,CHO
+1228,162.0,144.0,5,23,Chocolate,CHO
+1229,168.0,144.0,5,23,Chocolate,CHO
+1230,174.0,144.0,5,23,Chocolate,CHO
+1231,180.0,144.0,5,23,Chocolate,CHO
+1232,186.0,144.0,5,23,Chocolate,CHO
+1233,192.0,144.0,5,32,Red,ROU
+1234,198.0,144.0,5,32,Red,ROU
+1235,204.0,144.0,5,22,Toffee,CAR
+1236,210.0,144.0,5,22,Toffee,CAR
+1237,216.0,144.0,5,22,Toffee,CAR
+1238,222.0,144.0,5,22,Toffee,CAR
+1239,228.0,144.0,5,22,Toffee,CAR
+1240,234.0,144.0,5,32,Red,ROU
+1241,240.0,144.0,5,32,Red,ROU
+1242,246.0,144.0,5,23,Chocolate,CHO
+1243,252.0,144.0,5,23,Chocolate,CHO
+1244,258.0,144.0,5,23,Chocolate,CHO
+1245,264.0,144.0,5,21,Australian green,VEA
+1246,270.0,144.0,5,27,Grey,GRU
+1247,276.0,144.0,5,27,Grey,GRU
+1248,282.0,144.0,5,27,Grey,GRU
+1249,288.0,144.0,5,27,Grey,GRU
+1250,294.0,144.0,5,27,Grey,GRU
+1251,0.0,150.0,5,23,Chocolate,CHO
+1252,6.0,150.0,5,29,Charcoal,Ant
+1253,12.0,150.0,5,27,Grey,GRU
+1254,18.0,150.0,5,23,Chocolate,CHO
+1255,24.0,150.0,5,24,Black,Noi
+1256,30.0,150.0,5,24,Black,Noi
+1257,36.0,150.0,5,23,Chocolate,CHO
+1258,42.0,150.0,5,24,Black,Noi
+1259,48.0,150.0,5,31,Yellow,JAU
+1260,54.0,150.0,5,31,Yellow,JAU
+1261,60.0,150.0,5,22,Toffee,CAR
+1262,66.0,150.0,5,22,Toffee,CAR
+1263,72.0,150.0,5,22,Toffee,CAR
+1264,78.0,150.0,5,31,Yellow,JAU
+1265,84.0,150.0,5,31,Yellow,JAU
+1266,90.0,150.0,5,32,Red,ROU
+1267,96.0,150.0,5,24,Black,Noi
+1268,102.0,150.0,5,12,Blue moon,BEN
+1269,108.0,150.0,5,24,Black,Noi
+1270,114.0,150.0,5,12,Blue moon,BEN
+1271,120.0,150.0,5,12,Blue moon,BEN
+1272,126.0,150.0,5,24,Black,Noi
+1273,132.0,150.0,5,24,Black,Noi
+1274,138.0,150.0,5,24,Black,Noi
+1275,144.0,150.0,5,24,Black,Noi
+1276,150.0,150.0,5,24,Black,Noi
+1277,156.0,150.0,5,23,Chocolate,CHO
+1278,162.0,150.0,5,23,Chocolate,CHO
+1279,168.0,150.0,5,23,Chocolate,CHO
+1280,174.0,150.0,5,23,Chocolate,CHO
+1281,180.0,150.0,5,32,Red,ROU
+1282,186.0,150.0,5,32,Red,ROU
+1283,192.0,150.0,5,32,Red,ROU
+1284,198.0,150.0,5,22,Toffee,CAR
+1285,204.0,150.0,5,22,Toffee,CAR
+1286,210.0,150.0,5,22,Toffee,CAR
+1287,216.0,150.0,5,22,Toffee,CAR
+1288,222.0,150.0,5,22,Toffee,CAR
+1289,228.0,150.0,5,30,Havana,HAV
+1290,234.0,150.0,5,30,Havana,HAV
+1291,240.0,150.0,5,32,Red,ROU
+1292,246.0,150.0,5,23,Chocolate,CHO
+1293,252.0,150.0,5,23,Chocolate,CHO
+1294,258.0,150.0,5,23,Chocolate,CHO
+1295,264.0,150.0,5,27,Grey,GRU
+1296,270.0,150.0,5,21,Australian green,VEA
+1297,276.0,150.0,5,27,Grey,GRU
+1298,282.0,150.0,5,27,Grey,GRU
+1299,288.0,150.0,5,27,Grey,GRU
+1300,294.0,150.0,5,27,Grey,GRU
+1301,0.0,156.0,5,23,Chocolate,CHO
+1302,6.0,156.0,5,23,Chocolate,CHO
+1303,12.0,156.0,5,23,Chocolate,CHO
+1304,18.0,156.0,5,27,Grey,GRU
+1305,24.0,156.0,5,27,Grey,GRU
+1306,30.0,156.0,5,23,Chocolate,CHO
+1307,36.0,156.0,5,24,Black,Noi
+1308,42.0,156.0,5,24,Black,Noi
+1309,48.0,156.0,5,22,Toffee,CAR
+1310,54.0,156.0,5,32,Red,ROU
+1311,60.0,156.0,5,22,Toffee,CAR
+1312,66.0,156.0,5,32,Red,ROU
+1313,72.0,156.0,5,32,Red,ROU
+1314,78.0,156.0,5,22,Toffee,CAR
+1315,84.0,156.0,5,31,Yellow,JAU
+1316,90.0,156.0,5,31,Yellow,JAU
+1317,96.0,156.0,5,23,Chocolate,CHO
+1318,102.0,156.0,5,24,Black,Noi
+1319,108.0,156.0,5,24,Black,Noi
+1320,114.0,156.0,5,12,Blue moon,BEN
+1321,120.0,156.0,5,12,Blue moon,BEN
+1322,126.0,156.0,5,24,Black,Noi
+1323,132.0,156.0,5,24,Black,Noi
+1324,138.0,156.0,5,24,Black,Noi
+1325,144.0,156.0,5,24,Black,Noi
+1326,150.0,156.0,5,23,Chocolate,CHO
+1327,156.0,156.0,5,23,Chocolate,CHO
+1328,162.0,156.0,5,24,Black,Noi
+1329,168.0,156.0,5,23,Chocolate,CHO
+1330,174.0,156.0,5,32,Red,ROU
+1331,180.0,156.0,5,32,Red,ROU
+1332,186.0,156.0,5,32,Red,ROU
+1333,192.0,156.0,5,32,Red,ROU
+1334,198.0,156.0,5,32,Red,ROU
+1335,204.0,156.0,5,22,Toffee,CAR
+1336,210.0,156.0,5,22,Toffee,CAR
+1337,216.0,156.0,5,22,Toffee,CAR
+1338,222.0,156.0,5,22,Toffee,CAR
+1339,228.0,156.0,5,30,Havana,HAV
+1340,234.0,156.0,5,32,Red,ROU
+1341,240.0,156.0,5,32,Red,ROU
+1342,246.0,156.0,5,23,Chocolate,CHO
+1343,252.0,156.0,5,23,Chocolate,CHO
+1344,258.0,156.0,5,23,Chocolate,CHO
+1345,264.0,156.0,5,23,Chocolate,CHO
+1346,270.0,156.0,5,27,Grey,GRU
+1347,276.0,156.0,5,27,Grey,GRU
+1348,282.0,156.0,5,27,Grey,GRU
+1349,288.0,156.0,5,21,Australian green,VEA
+1350,294.0,156.0,5,21,Australian green,VEA
+1351,0.0,162.0,5,23,Chocolate,CHO
+1352,6.0,162.0,5,23,Chocolate,CHO
+1353,12.0,162.0,5,23,Chocolate,CHO
+1354,18.0,162.0,5,30,Havana,HAV
+1355,24.0,162.0,5,23,Chocolate,CHO
+1356,30.0,162.0,5,23,Chocolate,CHO
+1357,36.0,162.0,5,30,Havana,HAV
+1358,42.0,162.0,5,23,Chocolate,CHO
+1359,48.0,162.0,5,24,Black,Noi
+1360,54.0,162.0,5,24,Black,Noi
+1361,60.0,162.0,5,23,Chocolate,CHO
+1362,66.0,162.0,5,32,Red,ROU
+1363,72.0,162.0,5,32,Red,ROU
+1364,78.0,162.0,5,32,Red,ROU
+1365,84.0,162.0,5,31,Yellow,JAU
+1366,90.0,162.0,5,22,Toffee,CAR
+1367,96.0,162.0,5,32,Red,ROU
+1368,102.0,162.0,5,24,Black,Noi
+1369,108.0,162.0,5,12,Blue moon,BEN
+1370,114.0,162.0,5,24,Black,Noi
+1371,120.0,162.0,5,12,Blue moon,BEN
+1372,126.0,162.0,5,24,Black,Noi
+1373,132.0,162.0,5,24,Black,Noi
+1374,138.0,162.0,5,24,Black,Noi
+1375,144.0,162.0,5,24,Black,Noi
+1376,150.0,162.0,5,24,Black,Noi
+1377,156.0,162.0,5,24,Black,Noi
+1378,162.0,162.0,5,24,Black,Noi
+1379,168.0,162.0,5,24,Black,Noi
+1380,174.0,162.0,5,24,Black,Noi
+1381,180.0,162.0,5,32,Red,ROU
+1382,186.0,162.0,5,32,Red,ROU
+1383,192.0,162.0,5,32,Red,ROU
+1384,198.0,162.0,5,32,Red,ROU
+1385,204.0,162.0,5,30,Havana,HAV
+1386,210.0,162.0,5,22,Toffee,CAR
+1387,216.0,162.0,5,22,Toffee,CAR
+1388,222.0,162.0,5,22,Toffee,CAR
+1389,228.0,162.0,5,32,Red,ROU
+1390,234.0,162.0,5,32,Red,ROU
+1391,240.0,162.0,5,30,Havana,HAV
+1392,246.0,162.0,5,23,Chocolate,CHO
+1393,252.0,162.0,5,23,Chocolate,CHO
+1394,258.0,162.0,5,23,Chocolate,CHO
+1395,264.0,162.0,5,23,Chocolate,CHO
+1396,270.0,162.0,5,23,Chocolate,CHO
+1397,276.0,162.0,5,21,Australian green,VEA
+1398,282.0,162.0,5,27,Grey,GRU
+1399,288.0,162.0,5,27,Grey,GRU
+1400,294.0,162.0,5,29,Charcoal,Ant
+1401,0.0,168.0,5,24,Black,Noi
+1402,6.0,168.0,5,23,Chocolate,CHO
+1403,12.0,168.0,5,23,Chocolate,CHO
+1404,18.0,168.0,5,23,Chocolate,CHO
+1405,24.0,168.0,5,23,Chocolate,CHO
+1406,30.0,168.0,5,30,Havana,HAV
+1407,36.0,168.0,5,4,Old Pink,RSV
+1408,42.0,168.0,5,24,Black,Noi
+1409,48.0,168.0,5,24,Black,Noi
+1410,54.0,168.0,5,23,Chocolate,CHO
+1411,60.0,168.0,5,23,Chocolate,CHO
+1412,66.0,168.0,5,24,Black,Noi
+1413,72.0,168.0,5,28,Slate,ARD
+1414,78.0,168.0,5,24,Black,Noi
+1415,84.0,168.0,5,23,Chocolate,CHO
+1416,90.0,168.0,5,32,Red,ROU
+1417,96.0,168.0,5,24,Black,Noi
+1418,102.0,168.0,5,24,Black,Noi
+1419,108.0,168.0,5,24,Black,Noi
+1420,114.0,168.0,5,24,Black,Noi
+1421,120.0,168.0,5,12,Blue moon,BEN
+1422,126.0,168.0,5,24,Black,Noi
+1423,132.0,168.0,5,24,Black,Noi
+1424,138.0,168.0,5,24,Black,Noi
+1425,144.0,168.0,5,24,Black,Noi
+1426,150.0,168.0,5,24,Black,Noi
+1427,156.0,168.0,5,24,Black,Noi
+1428,162.0,168.0,5,24,Black,Noi
+1429,168.0,168.0,5,24,Black,Noi
+1430,174.0,168.0,5,24,Black,Noi
+1431,180.0,168.0,5,24,Black,Noi
+1432,186.0,168.0,5,32,Red,ROU
+1433,192.0,168.0,5,32,Red,ROU
+1434,198.0,168.0,5,32,Red,ROU
+1435,204.0,168.0,5,32,Red,ROU
+1436,210.0,168.0,5,32,Red,ROU
+1437,216.0,168.0,5,32,Red,ROU
+1438,222.0,168.0,5,30,Havana,HAV
+1439,228.0,168.0,5,32,Red,ROU
+1440,234.0,168.0,5,32,Red,ROU
+1441,240.0,168.0,5,22,Toffee,CAR
+1442,246.0,168.0,5,23,Chocolate,CHO
+1443,252.0,168.0,5,23,Chocolate,CHO
+1444,258.0,168.0,5,23,Chocolate,CHO
+1445,264.0,168.0,5,23,Chocolate,CHO
+1446,270.0,168.0,5,23,Chocolate,CHO
+1447,276.0,168.0,5,23,Chocolate,CHO
+1448,282.0,168.0,5,24,Black,Noi
+1449,288.0,168.0,5,28,Slate,ARD
+1450,294.0,168.0,5,28,Slate,ARD
+1451,0.0,174.0,5,24,Black,Noi
+1452,6.0,174.0,5,24,Black,Noi
+1453,12.0,174.0,5,24,Black,Noi
+1454,18.0,174.0,5,23,Chocolate,CHO
+1455,24.0,174.0,5,23,Chocolate,CHO
+1456,30.0,174.0,5,23,Chocolate,CHO
+1457,36.0,174.0,5,23,Chocolate,CHO
+1458,42.0,174.0,5,24,Black,Noi
+1459,48.0,174.0,5,23,Chocolate,CHO
+1460,54.0,174.0,5,30,Havana,HAV
+1461,60.0,174.0,5,23,Chocolate,CHO
+1462,66.0,174.0,5,24,Black,Noi
+1463,72.0,174.0,5,24,Black,Noi
+1464,78.0,174.0,5,23,Chocolate,CHO
+1465,84.0,174.0,5,23,Chocolate,CHO
+1466,90.0,174.0,5,24,Black,Noi
+1467,96.0,174.0,5,24,Black,Noi
+1468,102.0,174.0,5,24,Black,Noi
+1469,108.0,174.0,5,24,Black,Noi
+1470,114.0,174.0,5,24,Black,Noi
+1471,120.0,174.0,5,12,Blue moon,BEN
+1472,126.0,174.0,5,24,Black,Noi
+1473,132.0,174.0,5,24,Black,Noi
+1474,138.0,174.0,5,24,Black,Noi
+1475,144.0,174.0,5,24,Black,Noi
+1476,150.0,174.0,5,24,Black,Noi
+1477,156.0,174.0,5,24,Black,Noi
+1478,162.0,174.0,5,24,Black,Noi
+1479,168.0,174.0,5,24,Black,Noi
+1480,174.0,174.0,5,24,Black,Noi
+1481,180.0,174.0,5,24,Black,Noi
+1482,186.0,174.0,5,23,Chocolate,CHO
+1483,192.0,174.0,5,32,Red,ROU
+1484,198.0,174.0,5,30,Havana,HAV
+1485,204.0,174.0,5,32,Red,ROU
+1486,210.0,174.0,5,32,Red,ROU
+1487,216.0,174.0,5,32,Red,ROU
+1488,222.0,174.0,5,32,Red,ROU
+1489,228.0,174.0,5,32,Red,ROU
+1490,234.0,174.0,5,32,Red,ROU
+1491,240.0,174.0,5,30,Havana,HAV
+1492,246.0,174.0,5,23,Chocolate,CHO
+1493,252.0,174.0,5,23,Chocolate,CHO
+1494,258.0,174.0,5,23,Chocolate,CHO
+1495,264.0,174.0,5,23,Chocolate,CHO
+1496,270.0,174.0,5,23,Chocolate,CHO
+1497,276.0,174.0,5,23,Chocolate,CHO
+1498,282.0,174.0,5,24,Black,Noi
+1499,288.0,174.0,5,24,Black,Noi
+1500,294.0,174.0,5,24,Black,Noi
+1501,0.0,180.0,5,24,Black,Noi
+1502,6.0,180.0,5,24,Black,Noi
+1503,12.0,180.0,5,24,Black,Noi
+1504,18.0,180.0,5,24,Black,Noi
+1505,24.0,180.0,5,24,Black,Noi
+1506,30.0,180.0,5,23,Chocolate,CHO
+1507,36.0,180.0,5,23,Chocolate,CHO
+1508,42.0,180.0,5,24,Black,Noi
+1509,48.0,180.0,5,23,Chocolate,CHO
+1510,54.0,180.0,5,23,Chocolate,CHO
+1511,60.0,180.0,5,24,Black,Noi
+1512,66.0,180.0,5,24,Black,Noi
+1513,72.0,180.0,5,23,Chocolate,CHO
+1514,78.0,180.0,5,23,Chocolate,CHO
+1515,84.0,180.0,5,30,Havana,HAV
+1516,90.0,180.0,5,30,Havana,HAV
+1517,96.0,180.0,5,23,Chocolate,CHO
+1518,102.0,180.0,5,23,Chocolate,CHO
+1519,108.0,180.0,5,24,Black,Noi
+1520,114.0,180.0,5,12,Blue moon,BEN
+1521,120.0,180.0,5,24,Black,Noi
+1522,126.0,180.0,5,24,Black,Noi
+1523,132.0,180.0,5,24,Black,Noi
+1524,138.0,180.0,5,24,Black,Noi
+1525,144.0,180.0,5,24,Black,Noi
+1526,150.0,180.0,5,24,Black,Noi
+1527,156.0,180.0,5,24,Black,Noi
+1528,162.0,180.0,5,24,Black,Noi
+1529,168.0,180.0,5,24,Black,Noi
+1530,174.0,180.0,5,24,Black,Noi
+1531,180.0,180.0,5,24,Black,Noi
+1532,186.0,180.0,5,24,Black,Noi
+1533,192.0,180.0,5,32,Red,ROU
+1534,198.0,180.0,5,30,Havana,HAV
+1535,204.0,180.0,5,30,Havana,HAV
+1536,210.0,180.0,5,32,Red,ROU
+1537,216.0,180.0,5,32,Red,ROU
+1538,222.0,180.0,5,32,Red,ROU
+1539,228.0,180.0,5,32,Red,ROU
+1540,234.0,180.0,5,32,Red,ROU
+1541,240.0,180.0,5,32,Red,ROU
+1542,246.0,180.0,5,32,Red,ROU
+1543,252.0,180.0,5,32,Red,ROU
+1544,258.0,180.0,5,32,Red,ROU
+1545,264.0,180.0,5,32,Red,ROU
+1546,270.0,180.0,5,23,Chocolate,CHO
+1547,276.0,180.0,5,23,Chocolate,CHO
+1548,282.0,180.0,5,23,Chocolate,CHO
+1549,288.0,180.0,5,24,Black,Noi
+1550,294.0,180.0,5,24,Black,Noi
+1551,0.0,186.0,5,24,Black,Noi
+1552,6.0,186.0,5,24,Black,Noi
+1553,12.0,186.0,5,24,Black,Noi
+1554,18.0,186.0,5,24,Black,Noi
+1555,24.0,186.0,5,24,Black,Noi
+1556,30.0,186.0,5,24,Black,Noi
+1557,36.0,186.0,5,24,Black,Noi
+1558,42.0,186.0,5,24,Black,Noi
+1559,48.0,186.0,5,23,Chocolate,CHO
+1560,54.0,186.0,5,23,Chocolate,CHO
+1561,60.0,186.0,5,23,Chocolate,CHO
+1562,66.0,186.0,5,23,Chocolate,CHO
+1563,72.0,186.0,5,23,Chocolate,CHO
+1564,78.0,186.0,5,23,Chocolate,CHO
+1565,84.0,186.0,5,23,Chocolate,CHO
+1566,90.0,186.0,5,23,Chocolate,CHO
+1567,96.0,186.0,5,23,Chocolate,CHO
+1568,102.0,186.0,5,23,Chocolate,CHO
+1569,108.0,186.0,5,23,Chocolate,CHO
+1570,114.0,186.0,5,29,Charcoal,Ant
+1571,120.0,186.0,5,24,Black,Noi
+1572,126.0,186.0,5,24,Black,Noi
+1573,132.0,186.0,5,24,Black,Noi
+1574,138.0,186.0,5,24,Black,Noi
+1575,144.0,186.0,5,24,Black,Noi
+1576,150.0,186.0,5,24,Black,Noi
+1577,156.0,186.0,5,24,Black,Noi
+1578,162.0,186.0,5,24,Black,Noi
+1579,168.0,186.0,5,24,Black,Noi
+1580,174.0,186.0,5,24,Black,Noi
+1581,180.0,186.0,5,24,Black,Noi
+1582,186.0,186.0,5,24,Black,Noi
+1583,192.0,186.0,5,23,Chocolate,CHO
+1584,198.0,186.0,5,32,Red,ROU
+1585,204.0,186.0,5,32,Red,ROU
+1586,210.0,186.0,5,32,Red,ROU
+1587,216.0,186.0,5,32,Red,ROU
+1588,222.0,186.0,5,32,Red,ROU
+1589,228.0,186.0,5,32,Red,ROU
+1590,234.0,186.0,5,32,Red,ROU
+1591,240.0,186.0,5,32,Red,ROU
+1592,246.0,186.0,5,32,Red,ROU
+1593,252.0,186.0,5,32,Red,ROU
+1594,258.0,186.0,5,32,Red,ROU
+1595,264.0,186.0,5,32,Red,ROU
+1596,270.0,186.0,5,23,Chocolate,CHO
+1597,276.0,186.0,5,23,Chocolate,CHO
+1598,282.0,186.0,5,23,Chocolate,CHO
+1599,288.0,186.0,5,24,Black,Noi
+1600,294.0,186.0,5,24,Black,Noi
+1601,0.0,192.0,5,24,Black,Noi
+1602,6.0,192.0,5,24,Black,Noi
+1603,12.0,192.0,5,24,Black,Noi
+1604,18.0,192.0,5,24,Black,Noi
+1605,24.0,192.0,5,24,Black,Noi
+1606,30.0,192.0,5,24,Black,Noi
+1607,36.0,192.0,5,24,Black,Noi
+1608,42.0,192.0,5,24,Black,Noi
+1609,48.0,192.0,5,24,Black,Noi
+1610,54.0,192.0,5,24,Black,Noi
+1611,60.0,192.0,5,24,Black,Noi
+1612,66.0,192.0,5,24,Black,Noi
+1613,72.0,192.0,5,23,Chocolate,CHO
+1614,78.0,192.0,5,23,Chocolate,CHO
+1615,84.0,192.0,5,23,Chocolate,CHO
+1616,90.0,192.0,5,23,Chocolate,CHO
+1617,96.0,192.0,5,23,Chocolate,CHO
+1618,102.0,192.0,5,23,Chocolate,CHO
+1619,108.0,192.0,5,23,Chocolate,CHO
+1620,114.0,192.0,5,23,Chocolate,CHO
+1621,120.0,192.0,5,29,Charcoal,Ant
+1622,126.0,192.0,5,29,Charcoal,Ant
+1623,132.0,192.0,5,23,Chocolate,CHO
+1624,138.0,192.0,5,24,Black,Noi
+1625,144.0,192.0,5,24,Black,Noi
+1626,150.0,192.0,5,24,Black,Noi
+1627,156.0,192.0,5,24,Black,Noi
+1628,162.0,192.0,5,24,Black,Noi
+1629,168.0,192.0,5,24,Black,Noi
+1630,174.0,192.0,5,24,Black,Noi
+1631,180.0,192.0,5,24,Black,Noi
+1632,186.0,192.0,5,24,Black,Noi
+1633,192.0,192.0,5,24,Black,Noi
+1634,198.0,192.0,5,32,Red,ROU
+1635,204.0,192.0,5,32,Red,ROU
+1636,210.0,192.0,5,32,Red,ROU
+1637,216.0,192.0,5,32,Red,ROU
+1638,222.0,192.0,5,32,Red,ROU
+1639,228.0,192.0,5,32,Red,ROU
+1640,234.0,192.0,5,32,Red,ROU
+1641,240.0,192.0,5,32,Red,ROU
+1642,246.0,192.0,5,32,Red,ROU
+1643,252.0,192.0,5,32,Red,ROU
+1644,258.0,192.0,5,32,Red,ROU
+1645,264.0,192.0,5,23,Chocolate,CHO
+1646,270.0,192.0,5,23,Chocolate,CHO
+1647,276.0,192.0,5,23,Chocolate,CHO
+1648,282.0,192.0,5,23,Chocolate,CHO
+1649,288.0,192.0,5,24,Black,Noi
+1650,294.0,192.0,5,24,Black,Noi

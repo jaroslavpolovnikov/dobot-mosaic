@@ -1,0 +1,33 @@
+color_index,color_name,code,count,r,g,b
+1,Super White,BAS,0,233,230,223
+2,White,BAU,1,230,225,205
+3,Rose,Rsu,0,201,172,166
+4,Old Pink,RSV,51,179,144,125
+5,Parma,Par,4,190,178,178
+6,Vanilla,Van,0,225,213,171
+7,Ivory,Ivo,1,217,201,168
+8,Honey,MIE,1,216,188,148
+9,Pale blue,BEP,0,168,178,187
+10,Blue,BEU,2,135,162,183
+11,Dark blue,BEF,6,97,130,161
+12,Blue moon,BEN,80,63,98,138
+13,Ontario,ONT,0,217,203,177
+14,Linen,Lin,1,187,173,147
+15,Mole,TAU,0,151,136,115
+16,Coffee,CAF,1,138,117,90
+17,Pistachio,PIS,0,184,196,176
+18,Pale green,VEP,0,156,169,160
+19,Green,VEU,0,135,152,142
+20,Dark green,VEF,26,95,118,110
+21,Australian green,VEA,56,120,123,106
+22,Toffee,CAR,82,147,117,67
+23,Chocolate,CHO,333,98,75,61
+24,Black,Noi,634,68,67,72
+25,Pearl grey,Per,0,199,197,185
+26,Pale grey,GRP,0,168,162,148
+27,Grey,GRU,43,134,127,117
+28,Slate,ARD,13,114,114,114
+29,Charcoal,Ant,34,124,117,111
+30,Havana,HAV,42,133,99,72
+31,Yellow,JAU,103,198,163,95
+32,Red,ROU,136,124,75,58

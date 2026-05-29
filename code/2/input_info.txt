@@ -1,0 +1,6 @@
+# Mosaic generator settings
+grout_mm=1
+grout_color=0,0,0
+tile_sizes_mm=5x5
+output_width_mm=300
+color_metric=rgb
